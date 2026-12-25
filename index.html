@@ -1435,6 +1435,26 @@ html.booting{overflow:hidden}
 @keyframes runpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.7),0 0 14px 2px rgba(255,214,235,.35);transform:scale(1)}50%{box-shadow:0 0 0 12px rgba(255,255,255,0),0 0 42px 12px rgba(255,214,235,.75);transform:scale(1.045)}}
 @media (prefers-reduced-motion:reduce){.idle-run{animation:none}}
 
+/* ===== Dec 25 2026: one calm case-study grid, smaller tiles ===== */
+.work-h{margin-bottom:44px}
+.tiles-s{gap:64px 56px}
+.tiles-s .tile .pv{aspect-ratio:3/2}
+.tiles-s .tile b{font-size:1.3rem}
+.tiles-s .tile .pv b{font-size:inherit}
+.tiles-s .tile .tl-u,.tiles-s .tile .tl-a{font-size:.88rem}
+.ttag{justify-self:start;margin-top:4px;padding:4px 10px;border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:999px;font-size:.72rem;line-height:1.2;color:var(--ink)}
+@media (max-width:960px){.tiles-s{gap:48px 32px}}
+@media (max-width:620px){
+  .work-h{margin-bottom:30px}
+  .tiles-s{grid-template-columns:1fr;gap:30px}
+  .tiles-s .tile{grid-template-columns:124px minmax(0,1fr);column-gap:18px;row-gap:5px;grid-template-rows:auto auto auto 1fr}
+  .tiles-s .tile .pv{grid-row:1/5;aspect-ratio:1;margin:0;align-self:start}
+  .tiles-s .tile b{font-size:1.15rem}
+  .nda-badge{font-size:7px;padding:5px 7px}
+  .t-cs .pv img{object-position:86% 0}
+  .nda-ph{border-radius:13px;padding:3px}.nda-scr,.nda-glass{border-radius:10px}.nda-glass{inset:3px}
+  .psy{border-width:4px}.psy-t,.psy-ms{display:none}
+}
 </style>
 </head><body>
 
@@ -1456,7 +1476,7 @@ html.booting{overflow:hidden}
 <nav class="nav">
   <div class="wrap">
     <a class="brand" href="#top">NOOR<i>.</i>FATIMA</a>
-    <div class="navlinks"><a href="#work">Work</a><a href="#built">Shipped</a><a href="#about">Experience</a><a href="#who" class="whoLink">Who am I</a><a href="#contact">Contact</a></div>
+    <div class="navlinks"><a href="#work">Case studies</a><a href="#about">Experience</a><a href="#who" class="whoLink">Who am I</a><a href="#contact">Contact</a></div>
     <div class="navr">
       <div class="lens" role="group" aria-label="Viewing lens">
         <button id="lensU" aria-pressed="true">User</button>
@@ -1466,7 +1486,7 @@ html.booting{overflow:hidden}
     </div>
   </div>
   <div class="mmenu" id="mmenu" hidden>
-    <a href="#work">Work</a><a href="#built">Shipped</a><a href="#about">Experience</a><a href="#who" class="whoLink">Who am I</a><a href="#contact">Contact</a>
+    <a href="#work">Case studies</a><a href="#about">Experience</a><a href="#who" class="whoLink">Who am I</a><a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -1485,10 +1505,10 @@ html.booting{overflow:hidden}
   </div>
 </header>
 
-<section class="work" id="work" aria-label="Work">
+<section class="work" id="work" aria-label="Case studies">
   <div class="wrap">
-    <div class="work-h"><h2>Secure redesigns</h2><p>Playable redesigns built on real breaches. <span class="mono">Hover to preview · switch to Attacker to see the risk</span></p></div>
-        <div class="tiles tiles2">
+    <div class="work-h"><h2>Case studies</h2></div>
+    <div class="tiles tiles-s">
     <a class="tile t-oauth" href="#c1">
       <div class="pv" aria-hidden="true"><div class="pvphone" data-shot="c1-today"></div></div>
       <div class="tmeta"><span class="mono tk">Interactive prototype · Original vs redesign</span></div>
@@ -1503,98 +1523,6 @@ html.booting{overflow:hidden}
       <span class="tl-u">Twelve prompts, one tired person, one fake IT message.</span>
       <span class="tl-a">The pressure: approving is the fastest way to make it stop.</span>
     </a>
-    </div>
-  </div>
-</section>
-
-
-<!-- ============ BUILT & SHIPPED ============ -->
-<section class="work sect" id="built" aria-label="Built and shipped">
-  <div class="wrap">
-    <div class="work-h"><h2>Built &amp; shipped</h2><p>Real tools, real code, live right now. <span class="mono">Try them right here · open source on GitHub</span></p></div>
-    <div class="tiles tiles2">
-
-      <div class="tile ship t-snare">
-        <div class="pv">
-          <div class="sn" id="sn">
-            <div class="sn-win">
-              <div class="sn-chrome"><i></i><i></i><i></i><span>loopflix.example/checkout</span></div>
-              <div class="sn-page">
-                <div class="sn-top"><b>loopflix</b><span class="sn-timer" data-f="1">Offer ends in <em id="snT">09:57</em></span></div>
-                <div class="sn-h">Start your free week</div>
-                <div class="sn-plan"><span>Premium plan</span><b>$0.00 today</b></div>
-                <div class="sn-row" data-f="2"><i class="sn-cb"></i><span>Add Loopflix Protect+ <small>$4.99/mo</small></span></div>
-                <div class="sn-fine" data-f="3">Then $17.99/mo after 7 days. To cancel, call us Mon–Fri.</div>
-                <div class="sn-cta">Start free trial</div>
-                <div class="sn-no" data-f="4">No thanks, I hate saving money</div>
-                <div class="sn-allow" data-f="5"><b>Click “Allow”</b> to prove you’re not a robot</div>
-              </div>
-              <div class="sn-sweep" aria-hidden="true"></div>
-              <div class="sn-panel" aria-live="polite">
-                <div class="sn-ph"><span class="sn-logo">S</span><div><b>5 things to watch</b><small>Risk score 92/100</small></div></div>
-                <ol>
-                  <li><b>Fake countdown</b><small>Dark pattern · urgency</small></li>
-                  <li><b>Add-on already ticked</b><small>Dark pattern · sneaking</small></li>
-                  <li><b>Phone-only cancellation</b><small>Dark pattern · fine print</small></li>
-                  <li><b>Guilt-trip opt-out</b><small>Dark pattern · confirmshaming</small></li>
-                  <li class="hot"><b>“Click Allow” trick</b><small>Security trap · notification spam</small></li>
-                </ol>
-              </div>
-            </div>
-            <button class="sn-btn" type="button" id="snBtn"><span class="a">Scan this page</span><span class="b">Reset</span></button>
-          </div>
-        </div>
-        <div class="tmeta"><span class="mono tk">Chrome extension · 23 tests · Live</span></div>
-        <b>Snare</b>
-        <span class="tl-u">Reads a page like a skeptical UX designer and flags dark patterns, design-caused security traps and scary fine print, in plain language.</span>
-        <span class="tl-a">The trick it catches: “Click Allow to prove you’re human.”</span>
-        <div class="shiplinks">
-          <button class="sl go" type="button" data-demo="https://noor-fatima-khb.github.io/Snare/demo/index.html" data-title="Snare · live demo" data-gh="https://github.com/Noor-Fatima-khb/Snare">Try the full demo</button>
-          <a class="sl" href="https://github.com/Noor-Fatima-khb/Snare" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-
-      <div class="tile ship t-uni">
-        <div class="pv">
-          <div class="un" id="un">
-            <div class="un-top">
-              <span class="un-flag">Not real data</span>
-              <div class="un-locs" id="unLocs" role="group" aria-label="Locale"></div>
-            </div>
-            <div class="un-stage">
-              <div class="un-ghost" aria-hidden="true"><b>John Doe</b><span>123 Main St, Anytown</span><span>(555) 555-5555</span><span>Lorem ipsum dolor sit amet</span></div>
-              <div class="un-card" id="unCard">
-                <div class="un-av" id="unAv"></div>
-                <div class="un-id"><b id="unName" dir="auto"></b><small id="unLatin"></small></div>
-                <dl>
-                  <dt>Phone</dt><dd id="unPhone" dir="ltr"></dd>
-                  <dt>Address</dt><dd id="unAddr" dir="auto"></dd>
-                  <dt>Email</dt><dd id="unMail"></dd>
-                </dl>
-                <span class="un-cc" id="unCC"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="tmeta"><span class="mono tk">API · Web playground · Figma plugin · Live</span></div>
-        <b>Unipsum</b>
-        <span class="tl-u">Culturally accurate mock data in 15 locales, so designs get tested against real names, scripts and addresses instead of “John Doe”.</span>
-        <span class="tl-a">Every record is flagged synthetic, so fake data can’t pass as real.</span>
-        <div class="shiplinks">
-          <button class="sl go" type="button" data-demo="https://noor-fatima-khb.github.io/Unipsum/" data-title="Unipsum · playground" data-gh="https://github.com/Noor-Fatima-khb/Unipsum">Open the playground</button>
-          <a class="sl" href="https://github.com/Noor-Fatima-khb/Unipsum" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ============ MORE CASE STUDIES ============ -->
-<section class="work sect" id="more" aria-label="Other case studies">
-  <div class="wrap">
-    <div class="work-h"><h2>Other case studies</h2><p>Redesigns, internships and research. <span class="mono">Click to read</span></p></div>
-    <div class="tiles tiles2">
       <a class="tile t-cs" href="work/tiktok.html" data-cs="tiktok" data-title="TikTok Shop · Proof before purchase">
         <div class="pv"><img src="assets/work/tiktok.webp" alt="TikTok Shop redesign concept" loading="lazy" decoding="async"></div>
         <div class="tmeta"><span class="mono tk">Mobile app · Shopper trust</span></div>
@@ -1623,31 +1551,32 @@ html.booting{overflow:hidden}
         <span class="tl-u">Putting the creators members pay for back at the top of the home feed.</span>
         <span class="tl-a">When paid posts get buried, people stop trusting the feed.</span>
       </a>
-    </div>
-    <div class="tiles tiles-real">
     <div class="tile t-real t-cls">
       <div class="pv" aria-hidden="true"><div class="nda">
 <div class="nda-ph"><div class="nda-scr"><div class="nda-top"><span class="nda-av"></span><span class="nl" style="width:38%"></span><span class="nda-bell"></span></div><div class="nda-card"><span class="nl lt" style="width:34%"></span><span class="nda-bal"></span><span class="nl lt" style="width:52%"></span><span class="nda-chip"></span></div><div class="nda-acts"><span></span><span></span><span></span><span></span></div><div class="nda-sec"><span class="nl" style="width:30%"></span></div><div class="nda-row"><i></i><span class="nl" style="width:58%"></span><span class="na"></span></div><div class="nda-row"><i></i><span class="nl" style="width:44%"></span><span class="na"></span></div><div class="nda-row"><i></i><span class="nl" style="width:52%"></span><span class="na"></span></div><div class="nda-row"><i></i><span class="nl" style="width:38%"></span><span class="na"></span></div><div class="nda-cta"></div></div><div class="nda-glass"></div><div class="nda-sweep"></div></div>
 <div class="nda-badge"><svg viewBox="0 0 16 16" width="11" height="11"><path d="M4 7V5a4 4 0 1 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 1 0-4 0z" fill="currentColor"/></svg><span class="nb-u">Under NDA</span></div>
 </div></div>
-      <div class="tmeta"><span class="mono tk">Security Analyst Intern · Summer 2026</span></div>
+      <div class="tmeta"><span class="mono tk">Security Analyst · Summer 2026</span></div>
       <b>CeDAR</b>
       <span class="tl-u">Security strategy and protocol reviews for a product in development, working alongside the engineers. The product is under NDA; happy to walk through my process in person.</span>
       <span class="tl-a">Product details: classified.</span>
+      <span class="ttag">Internship</span>
     </div>
     <a class="tile t-real" href="#about">
       <div class="pv" aria-hidden="true"><div class="monitor"><div class="psy"><span class="fx">+</span><span class="stim">CALM</span><span class="psy-t">trial 12 / 80</span><span class="psy-ms">fixation 500 ms · stimulus 200 ms</span></div><div class="stand"></div></div></div>
-      <div class="tmeta"><span class="mono tk">Research work · Fall 2025</span></div>
+      <div class="tmeta"><span class="mono tk">Fall 2025</span></div>
       <b>SAVVY Lab</b>
       <span class="tl-u">Designing how participants experience an experiment, second by second.</span>
       <span class="tl-a">Timing is the interface. One wrong beat changes the result.</span>
+      <span class="ttag">Research</span>
     </a>
     <a class="tile t-real" href="#work" data-proc="p3">
       <div class="pv" aria-hidden="true"><div class="bshot pvb"><div class="bbar"><i></i><i></i><i></i><span>amfhinsurtech.com</span></div><img loading="lazy" decoding="async" src="assets/img/39fd2ec3.webp" alt=""></div></div>
-      <div class="tmeta"><span class="mono tk">Intern · Summer 2025 · Read the process</span></div>
+      <div class="tmeta"><span class="mono tk">Summer 2025 · Read the process</span></div>
       <b>AMFH InsurTech</b>
       <span class="tl-u">Making insurance plans comparable in one place.</span>
       <span class="tl-a">When choices are confusing, people trust the loudest one.</span>
+      <span class="ttag">Internship</span>
     </a>
     </div>
   </div>
@@ -1772,10 +1701,6 @@ html.booting{overflow:hidden}
   </div>
 </section>
 
-<section class="offclock" aria-label="Off the clock">
-  <div class="wrap oc-h"><div><p class="kick mono">Off the clock</p><h2>The person behind the <em>screens</em></h2></div><p class="oc-hint mono">Drag to explore · tap to open my story</p></div>
-  <div class="reel"><div class="strip" id="strip"><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/d6dff0d9.webp" alt="Noor at night by a waterfront" draggable="false" loading="lazy"></span><span class="sc-cap mono">Night walks <i>01A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/4d668835.webp" alt="A boxing ring with gloves" draggable="false" loading="lazy"></span><span class="sc-cap mono">Karate &amp; boxing <i>02A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/7b147d7e.webp" alt="A coffee bar with brewing equipment" draggable="false" loading="lazy"></span><span class="sc-cap mono">Black coffee <i>03A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/97e1893f.webp" alt="Pencil drawing of a panda" draggable="false" loading="lazy"></span><span class="sc-cap mono">Sketching <i>04A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/e19d1e1c.webp" alt="A classic film on a TV screen" draggable="false" loading="lazy"></span><span class="sc-cap mono">Movie nights <i>05A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/ac17603a.webp" alt="Plane wing over a city at night" draggable="false" loading="lazy"></span><span class="sc-cap mono">Window seat <i>06A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/41fc2b6f.webp" alt="Pencil drawing of a face" draggable="false" loading="lazy"></span><span class="sc-cap mono">Graphite <i>07A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/a2697d73.webp" alt="A classic film playing on a laptop" draggable="false" loading="lazy"></span><span class="sc-cap mono">Classics on repeat <i>08A</i></span></a><a class="sc" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/669aa32c.webp" alt="Noor on a marble staircase" draggable="false" loading="lazy"></span><span class="sc-cap mono">Travel <i>09A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/d6dff0d9.webp" alt="Noor at night by a waterfront" draggable="false" loading="lazy"></span><span class="sc-cap mono">Night walks <i>01A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/4d668835.webp" alt="A boxing ring with gloves" draggable="false" loading="lazy"></span><span class="sc-cap mono">Karate &amp; boxing <i>02A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/7b147d7e.webp" alt="A coffee bar with brewing equipment" draggable="false" loading="lazy"></span><span class="sc-cap mono">Black coffee <i>03A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/97e1893f.webp" alt="Pencil drawing of a panda" draggable="false" loading="lazy"></span><span class="sc-cap mono">Sketching <i>04A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/e19d1e1c.webp" alt="A classic film on a TV screen" draggable="false" loading="lazy"></span><span class="sc-cap mono">Movie nights <i>05A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/ac17603a.webp" alt="Plane wing over a city at night" draggable="false" loading="lazy"></span><span class="sc-cap mono">Window seat <i>06A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/41fc2b6f.webp" alt="Pencil drawing of a face" draggable="false" loading="lazy"></span><span class="sc-cap mono">Graphite <i>07A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/a2697d73.webp" alt="A classic film playing on a laptop" draggable="false" loading="lazy"></span><span class="sc-cap mono">Classics on repeat <i>08A</i></span></a><a class="sc" aria-hidden="true" tabindex="-1" href="#who" draggable="false"><span class="sc-img"><img src="assets/img/669aa32c.webp" alt="Noor on a marble staircase" draggable="false" loading="lazy"></span><span class="sc-cap mono">Travel <i>09A</i></span></a></div><span class="grain"></span><span class="vig"></span></div>
-</section>
 <footer class="wrap" id="contact">
   <p class="mono" style="color:var(--dim)">Contact</p>
   <h2 style="margin-top:14px">Connect</h2>
